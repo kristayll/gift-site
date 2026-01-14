@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание заявки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <img class="img-header" src="img/icons8-подарок-48 (1).png" alt="">
+        <ul class="ul-header">
+            <li class="li-header">
+                <a class="li-header" href="index.html">Главная</a>
+            </li>
+            <li class="li-header">
+                <a class="li-header" href="registration.html">Регистрация</a></li>
+            <li class="li-header">
+                <a class="li-header" href="Avtoriz.html">Авторизация</a>
+            </li>
+            <li class="li-header">
+                <a class="li-header" href="prosmotr.html">Просмотр своих заявок</a>
+            </li>
+            <li class="li-header">
+                <a class="li-header" href="zayavka.html">Создание заявки</a>
+            </li>
+            <li class="li-header">
+                <a class="li-header" href="Admin.html">Админ панель с заявками</a>
+            </li>
+        </ul>
+    </header>
+    <main class="main">
+        <div class="forma-z">
+            <h1 class="h1-forma">
+                Создать заявку на упаковку подарка
+            </h1>
+        <form class="form-z" action="">
+            <input class="inp-forma-z" type="text" name="name" placeholder="Ваше имя" required>
+            <input class="inp-forma-z" type="tel" name="phone" placeholder="Номер телефона" required pattern="[+0-9\s\-\(\)]+">
+            <p class="p-form">Выберите упаковку</p>
+            <select class="inp-forma-z-select">
+                <option value="0">Глянцевая бумага</option>
+                <option value="1">Картонная бумага</option>
+                <option value="2">Матовая бумага</option>
+                <option value="3">Крафтовая бумага</option>
+                <option value="4">Подарочный пакет</option>
+                <option value="5">Картонная коробка</option>
+                <option value="6">Прозрачная пластиковая каробка</option>
+            </select>
+            <input class="inp-forma-z" type="text" name="comment" placeholder="Ваш комментарий (необязательно)" >
+            <button class="btn-forma" type="submit">
+                Отправить заявку
+            </button>
+        </form>
+        </div>
+    </main>
+    <div class="podval">
+        <img src="img/black.png" alt="">
+        <ul class="ul-podval">
+            <li class="li-podval">
+                <a class="li-podval" href="index.html">Главная</a>
+            </li>
+            <li class="li-podval">
+                <a class="li-podval" href="registration.html">Регистрация</a></li>
+            <li class="li-podval">
+                <a class="li-podval" href="Avtoriz.html">Авторизация</a>
+            </li>
+            <li class="li-podval">
+                <a class="li-podval" href="prosmotr.html">Просмотр своих заявок</a>
+            </li>
+            <li class="li-podval">
+                <a class="li-podval" href="zayavka.html">Создание заявки</a>
+            </li>
+            <li class="li-podval">
+                <a class="li-podval" href="Admin.html">Админ панель с заявками</a>
+            </li>
+        </ul>
+    </div>
+    <footer class="footer">
+        <p class="p-footer">&reg; Все права защищены</p>
+    </footer>
+</body>
+</html>
